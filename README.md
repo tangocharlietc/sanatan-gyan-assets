@@ -13,6 +13,7 @@ Served through jsDelivr:
 | img/gita/krishna-arjuna-portrait.webp | Krishna Arjuna Gita, Wikimedia Commons | Public domain |
 | img/gita/krishna-instructs.webp | Krishna instructing Arjuna, Wikimedia Commons | Public domain |
 
+| img/gita/gita-dawn-hero.webp, img/gita/dawn-1..6.webp | Generated locally (PIL) — dawn gradients, sun, dharmachakra motif | Ours, CC0 |
 ## Rules
 
 - Public domain or CC0 only — keep the provenance table updated.
