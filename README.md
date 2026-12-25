@@ -1,2 +1,20 @@
 # sanatan-gyan-assets
-Artwork &amp; media for sanatan-gyan.us (public domain art, served via jsDelivr CDN)
+
+Artwork and media for sanatan-gyan.us — public-domain paintings only.
+Served through jsDelivr:
+
+    https://cdn.jsdelivr.net/gh/tangocharlietc/sanatan-gyan-assets@main/img/<path>
+
+## Provenance
+
+| file | source | license |
+|---|---|---|
+| img/gita/gita-upadesh-hero.webp | Sri Krishna preaching Gita Upadesh to Arjun, Kashmir School (Google Cultural Institute), Wikimedia Commons | Public domain |
+| img/gita/krishna-arjuna-portrait.webp | Krishna Arjuna Gita, Wikimedia Commons | Public domain |
+| img/gita/krishna-instructs.webp | Krishna instructing Arjuna, Wikimedia Commons | Public domain |
+
+## Rules
+
+- Public domain or CC0 only — keep the provenance table updated.
+- Optimize before committing: webp, ≤ ~500KB, ≤1920px wide.
+- jsDelivr caches aggressively — bump a tag or rename a file to refresh.
