@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512">
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#fdf3d0"/>
+      <stop offset="0.45" stop-color="#f2cf7e"/>
+      <stop offset="1" stop-color="#d99a35"/>
+    </linearGradient>
+    <linearGradient id="spire" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8b558"/>
+      <stop offset="1" stop-color="#b06f1e"/>
+    </linearGradient>
+    <radialGradient id="mouth" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#a35c14"/>
+      <stop offset="1" stop-color="#5c2c08"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" fill="#7a1f14"/>
+  <!-- spire: tiered spiral cone -->
+  <g fill="url(#spire)">
+    <path d="M31 4 C28 6 28 9 31 10 L34 10 C37 8 36 5 33 4 Z"/>
+    <path d="M27 9 C24 11 24 14 27 15 L34 15 C37 13 36 10 33 9 Z"/>
+    <path d="M22 14 C18 16 18 20 22 21 L34 21 C38 19 37 15 33 14 Z"/>
+    <path d="M17 19 C12 22 12 27 17 28 L34 28 C39 26 38 20 33 19 Z"/>
+  </g>
+  <!-- body: elongated shell, tapered canal to lower-left, lip to the right -->
+  <path d="M8 52 C6 46 10 40 16 34 C22 29 30 27 38 28 C47 29 54 34 55 40 C56 46 52 51 45 54 C36 58 24 58 16 55 C11 53 8 53 8 52 Z"
+        fill="url(#shell)"/>
+  <!-- aperture: shell mouth, right side -->
+  <ellipse cx="45" cy="42" rx="6" ry="8" fill="url(#mouth)" transform="rotate(-20 45 42)"/>
+  <ellipse cx="44" cy="41" rx="3" ry="4.6" fill="#3c1c06" transform="rotate(-20 44 41)"/>
+  <!-- lip highlight -->
+  <path d="M38 53 C45 55 52 51 55 44 C55.6 50 51 56 43 58 C35 60 26 59 19 55 C26 57 33 57 38 53 Z"
+        fill="#fbe9b8" opacity="0.5"/>
+  <!-- spiral hint -->
+  <path d="M29 11 C27 12 27 14 29 14 C31 14 31 12 30 12" fill="none" stroke="#8a4a10" stroke-width="1.1" opacity="0.6"/>
+</svg>
